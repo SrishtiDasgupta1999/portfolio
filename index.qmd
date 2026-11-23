@@ -49,7 +49,7 @@ This portfolio is a collection of the questions I’ve been exploring along the 
 - **Analytical & GIS:** Spatial analysis (GIS, statistics, econometrics), Python (data analysis & visualization), spatial behavioral mapping.
 - **Communication & Research:** Research communication, content writing, digital publishing, web/content management.
 - **Design & Visuals:** Adobe Creative Suite (InDesign, Photoshop, Illustrator), architectural analysis, visual storytelling.
-- **Languages:** English (IELTS Band 8), Hindi (Bilingual), Bengali (Native), Swedish (SFI C completed / SFI D in progress, Aim till SVA 3).
+- **Languages:** English (IELTS Band 8), Hindi (Bilingual), Bengali (Native), Swedish (SFI completed, Aim till SVA 3).
 
 ------------------------------------------------------------------------
 
