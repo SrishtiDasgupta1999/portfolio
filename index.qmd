@@ -38,9 +38,8 @@ This portfolio is a collection of the questions I’ve been exploring along the 
 ::: g-col-12
 **Other Academic Work**
 
-[Academic Works](academic.qmd){.btn .btn-outline-primary role="button"}
+[Academic Works](Academic%20work.qmd){.btn .btn-outline-primary role="button"}
 :::
-::::::
 
 ------------------------------------------------------------------------
 
