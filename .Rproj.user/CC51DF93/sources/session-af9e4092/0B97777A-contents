@@ -1,25 +1,16 @@
-project:
-  type: website
-  output-dir: docs
-
 website:
   title: "Srishti Dasgupta"
   navbar:
     left:
-      - text: "Home"
-        href: index.html
+      - href: index.qmd
+        text: Home
       - text: "Spatial Analysis Projects"
         menu:
-          - text: "Södertälje Parking"
-            href: sodertalje-parking.html
-          - text: "Stockholm Transit"
-            href: stockholm-transit.html
-          - text: "COOLNET"
-            href: coolnet.html
-      - text: "Academic Works"
-        href: Academic work.html
-
-format:
-  html:
-    theme: cosmo
-    toc: true
+          - href: coolnet.qmd
+            text: "CoolNet Framework"
+          - href: stockholm-transit.qmd
+            text: "Stockholm Transit Accessibility"
+          - href: sodertalje-parking.qmd
+            text: "Surface Parking Optimization"
+      - href: "Academic work.qmd"
+        text: "Academic Works"
