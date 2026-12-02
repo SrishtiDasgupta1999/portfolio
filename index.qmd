@@ -16,7 +16,7 @@ This portfolio is a collection of the questions I’ve been exploring along the 
 
 ## Featured Projects
 
-::::::: grid
+::::: grid
 ::: g-col-4
 **Climate-Adaptive Urban Infrastructure**
 
@@ -44,7 +44,6 @@ This portfolio is a collection of the questions I’ve been exploring along the 
 
 ------------------------------------------------------------------------
 
-
 ## Core Technical & Analytical Skills
 
 - **Analytical & GIS:** Spatial analysis (GIS, statistics, econometrics), Python (data analysis & visualization), spatial behavioral mapping.
@@ -53,7 +52,6 @@ This portfolio is a collection of the questions I’ve been exploring along the 
 - **Languages:** English (IELTS Band 8), Hindi (Bilingual), Bengali (Native), Swedish (SFI completed, Aim till SVA 3).
 
 ------------------------------------------------------------------------
-
 
 ## Curriculum Vitae
 
