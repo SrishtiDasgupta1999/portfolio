@@ -162,11 +162,10 @@ leaflet(malmo) %>%
     }
   ")
 ```
-
-\#
+---
 
 ### Presentation Slide Deck
 
 {{< pdf "docs/assets/presentation.pdf" width=100% height=600px >}}
 
-\[📄 Download Presentation PDF\](docs/assets/presentation.pdf){.btn .btn-primary role="button" target="\_blank"}
+[📄 Download Presentation PDF](docs/assets/presentation.pdf){.btn .btn-primary role="button" target="_blank"}
