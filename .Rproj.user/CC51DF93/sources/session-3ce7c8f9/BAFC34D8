@@ -3,7 +3,7 @@
     "path": "~/portfolio/index.qmd",
     "project_path": "index.qmd",
     "type": "quarto_markdown",
-    "hash": "1581953873",
+    "hash": "2798506147",
     "contents": "",
     "dirty": false,
     "created": 1786105767027.0,
@@ -16,16 +16,16 @@
         "Source": "Source",
         "docOutlineVisible": "1",
         "rmdVisualCollapsedChunks": "",
-        "rmdVisualModeLocation": "2:500",
-        "cursorPosition": "59,117",
-        "scrollLine": "37"
+        "rmdVisualModeLocation": "1327:886.4000244140625",
+        "cursorPosition": "59,113",
+        "scrollLine": "38"
     },
     "folds": "",
-    "lastKnownWriteTime": 1796174627,
+    "lastKnownWriteTime": 1796174933,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1796174627550,
+    "last_content_update": 1796174933892,
     "read_only": false,
     "read_only_alternatives": []
 }
