@@ -1,0 +1,31 @@
+{
+    "id": "BAFC34D8",
+    "path": "~/portfolio/index.qmd",
+    "project_path": "index.qmd",
+    "type": "quarto_markdown",
+    "hash": "2798506147",
+    "contents": "",
+    "dirty": false,
+    "created": 1786105767027.0,
+    "source_on_save": true,
+    "relative_order": 1,
+    "properties": {
+        "rmdVisualMode": "false",
+        "rmdVisualWrapConfigured": "true",
+        "source_window_id": "",
+        "Source": "Source",
+        "docOutlineVisible": "1",
+        "rmdVisualCollapsedChunks": "",
+        "rmdVisualModeLocation": "1327:886.4000244140625",
+        "cursorPosition": "57,40",
+        "scrollLine": "35"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1796175017,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1796175017156,
+    "read_only": false,
+    "read_only_alternatives": []
+}
