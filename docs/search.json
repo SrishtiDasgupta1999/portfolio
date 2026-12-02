@@ -25,14 +25,14 @@
     "href": "index.html",
     "title": "Srishti Dasgupta",
     "section": "",
-    "text": "I’m an architect turned urban planning researcher, currently studying Sustainable Urban Planning and Design at KTH in Stockholm.\nI’m interested in resilient cities and the different questions that come with trying to make them more sustainable: how places adapt to climate change, how people move through them, how resources are distributed, and how we make decisions about their future.\nThis portfolio is a collection of the questions I’ve been exploring along the way."
+    "text": "I am an architect turned urban planning researcher, currently studying Sustainable Urban Planning and Design at KTH in Stockholm.\nI am interested in resilient cities and the different questions that come with trying to make them more sustainable: how places adapt to climate change, how people move through them, how resources are distributed, and how we make decisions about their future.\nThis portfolio is a collection of the questions I have been exploring along the way."
   },
   {
     "objectID": "index.html#hi-im-srishti.",
     "href": "index.html#hi-im-srishti.",
     "title": "Srishti Dasgupta",
     "section": "",
-    "text": "I’m an architect turned urban planning researcher, currently studying Sustainable Urban Planning and Design at KTH in Stockholm.\nI’m interested in resilient cities and the different questions that come with trying to make them more sustainable: how places adapt to climate change, how people move through them, how resources are distributed, and how we make decisions about their future.\nThis portfolio is a collection of the questions I’ve been exploring along the way."
+    "text": "I am an architect turned urban planning researcher, currently studying Sustainable Urban Planning and Design at KTH in Stockholm.\nI am interested in resilient cities and the different questions that come with trying to make them more sustainable: how places adapt to climate change, how people move through them, how resources are distributed, and how we make decisions about their future.\nThis portfolio is a collection of the questions I have been exploring along the way."
   },
   {
     "objectID": "index.html#featured-projects",
@@ -54,5 +54,26 @@
     "title": "Srishti Dasgupta",
     "section": "Curriculum Vitae",
     "text": "Curriculum Vitae\nDownload PDF file.\n📄 Download Full CV (PDF)"
+  },
+  {
+    "objectID": "coolnet.html",
+    "href": "coolnet.html",
+    "title": "CoolNet Framework",
+    "section": "",
+    "text": "The starting point for CoolNet was urban heat. I wanted to go beyond mapping where temperatures are higher and look at what else is happening in those places, including the infrastructure and environmental resources already present.\nUsing Malmö as a pilot, I combined heat, vegetation, built form, income, and proximity to water to identify areas where several factors overlap. The framework then explores how existing infrastructure could be used as an asset for adaptation, rather than treating every intervention as something that needs to be newly built.\nHow can we use what a city already has to make it more resilient to heat?"
+  },
+  {
+    "objectID": "coolnet.html#project-overview",
+    "href": "coolnet.html#project-overview",
+    "title": "CoolNet Framework",
+    "section": "",
+    "text": "The starting point for CoolNet was urban heat. I wanted to go beyond mapping where temperatures are higher and look at what else is happening in those places, including the infrastructure and environmental resources already present.\nUsing Malmö as a pilot, I combined heat, vegetation, built form, income, and proximity to water to identify areas where several factors overlap. The framework then explores how existing infrastructure could be used as an asset for adaptation, rather than treating every intervention as something that needs to be newly built.\nHow can we use what a city already has to make it more resilient to heat?"
+  },
+  {
+    "objectID": "coolnet.html#project-deliverables",
+    "href": "coolnet.html#project-deliverables",
+    "title": "CoolNet Framework",
+    "section": "Project Deliverables",
+    "text": "Project Deliverables\n\nPilot Site: Malmö\n\n\n\n\n\n\n#\n\n\nPresentation Slide Deck\nDownload PDF file.\n[📄 Download Presentation PDF](docs/assets/presentation.pdf){.btn .btn-primary role=“button” target=“_blank”}"
   }
 ]

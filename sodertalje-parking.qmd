@@ -45,8 +45,8 @@ library(sf)
 library(leaflet)
 library(htmlwidgets)
 
-# 1. Load GeoJSON dataset from assets/"~/sodertalje_parking_tiers.geojson" and transform CRS to WGS84
-parking_data <- st_read("assets/sodertalje_parking_tiers.geojson", quiet = TRUE, int64_as_string = TRUE) %>% 
+# 1. Load GeoJSON dataset from "docs/assets/sodertalje_parking_tiers.geojson" and transform CRS to WGS84
+parking_data <- st_read("docs/assets/sodertalje_parking_tiers.geojson", quiet = TRUE, int64_as_string = TRUE) %>% 
   st_transform(crs = 4326)
 
 # 2. Standardize column names automatically

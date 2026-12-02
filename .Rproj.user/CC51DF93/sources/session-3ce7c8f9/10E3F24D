@@ -3,7 +3,7 @@
     "path": "~/portfolio/coolnet.qmd",
     "project_path": "coolnet.qmd",
     "type": "quarto_markdown",
-    "hash": "0",
+    "hash": "3629542805",
     "contents": "",
     "dirty": false,
     "created": 1786114133728.0,
@@ -21,11 +21,11 @@
         "rmdVisualModeLocation": "3435:1200"
     },
     "folds": "",
-    "lastKnownWriteTime": 1796171458,
+    "lastKnownWriteTime": 1796174486,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1796171458712,
+    "last_content_update": 1796174486975,
     "read_only": false,
     "read_only_alternatives": []
 }
