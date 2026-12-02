@@ -1,0 +1,32 @@
+{
+    "id": "5E79D1CB",
+    "path": "~/portfolio/sodertalje-parking.qmd",
+    "project_path": "sodertalje-parking.qmd",
+    "type": "quarto_markdown",
+    "hash": "890471694",
+    "contents": "",
+    "dirty": false,
+    "created": 1793709537685.0,
+    "source_on_save": false,
+    "relative_order": 6,
+    "properties": {
+        "rmdVisualMode": "true",
+        "rmdVisualWrapConfigured": "true",
+        "tempName": "Untitled1",
+        "source_window_id": "",
+        "Source": "Source",
+        "docOutlineVisible": "1",
+        "rmdVisualCollapsedChunks": "",
+        "cursorPosition": "38,0",
+        "scrollLine": "70",
+        "rmdVisualModeLocation": "2541:1003.2000122070312"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1796174168,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1796174168257,
+    "read_only": false,
+    "read_only_alternatives": []
+}

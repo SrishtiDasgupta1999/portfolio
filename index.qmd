@@ -55,6 +55,6 @@ This portfolio is a collection of the questions I’ve been exploring along the 
 
 ## Curriculum Vitae
 
-{{< pdf "docs/assets/Srishti Dasgupta CV.pdf" width=100% height=700px >}}
+{{< pdf "docs/assets/Srishti Dasgupta(S)_CV.pdf" width=100% height=700px >}}
 
-[📄 Download Full CV (PDF)](docs/assets/Srishti%20Dasgupta%20CV.pdf){.btn .btn-primary role="button" target="_blank"}
+[📄 Download Full CV (PDF)](docs/assets/Srishti Dasgupta(S)_CV..pdf){.btn .btn-primary role="button" target="_blank"}
