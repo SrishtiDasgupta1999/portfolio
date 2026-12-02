@@ -9,7 +9,7 @@ resources:
 
 ## 1. Environmental Aspects of the Built Environment
 
-**Project Focus:** Bergshamra Environmental Assessment & Urban Impact\
+**Project Focus:** Bergshamra Environmental Assessment & Urban Impact
 
 This report evaluates the environmental dimensions and localized impact of urban development within Bergshamra. The study analyzes ecological connectivity, microclimate considerations, and spatial integration within the built environment framework.
 
@@ -17,12 +17,12 @@ This report evaluates the environmental dimensions and localized impact of urban
 - **Supervisor:** Tove Malmqvist Stigell
 
 ::: {style="position: relative; padding-bottom: 75%; height: 0; overflow: hidden; max-width: 100%; margin-top: 15px; margin-bottom: 10px; border: 1px solid #ddd; border-radius: 8px;"}
-<iframe src="docs/assets/Environmental aspects of built environment_Bergshamra).pdf" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;" type="application/pdf">
+<iframe src="assets/Environmental%20aspects%20of%20built%20environment_Bergshamra%29.pdf" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;" type="application/pdf">
 
 </iframe>
 :::
 
-<p><a href="docs/assets/Environmental aspects of built environment_Bergshamra).pdf" target="_blank" class="btn btn-outline-primary btn-sm" role="button"> 📄 View / Download Bergshamra Report (PDF) </a></p>
+<p><a href="assets/Environmental%20aspects%20of%20built%20environment_Bergshamra%29.pdf" target="_blank" class="btn btn-outline-primary btn-sm" role="button"> 📄 View / Download Bergshamra Report (PDF) </a></p>
 
 
 ## 2. Strategic Environmental assessment
@@ -36,9 +36,9 @@ A statutory Strategic Environmental Assessment evaluating the municipal comprehe
 - **Supervisor / Examiner:** Berit Brokking Balfors
 
 ::: {style="position: relative; padding-bottom: 75%; height: 0; overflow: hidden; max-width: 100%; margin-top: 15px; margin-bottom: 10px; border: 1px solid #ddd; border-radius: 8px;"}
-<iframe src="docs/assets/Strategic environment assessment report.pdf" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;" type="application/pdf">
+<iframe src="assets/Strategic%20environment%20assessment%20report.pdf" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;" type="application/pdf">
 
 </iframe>
 :::
 
-<p><a href="docs/assets/Strategic environment assessment report.pdf" target="_blank" class="btn btn-outline-primary btn-sm" role="button"> 📄 View / Download Linköping SEA Report (PDF) </a></p>
+<p><a href="assets/Strategic%20environment%20assessment%20report.pdf" target="_blank" class="btn btn-outline-primary btn-sm" role="button"> 📄 View / Download Linköping SEA Report (PDF) </a></p>
