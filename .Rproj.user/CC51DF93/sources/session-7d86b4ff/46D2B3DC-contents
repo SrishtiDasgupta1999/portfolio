@@ -1,0 +1,16 @@
+website:
+  title: "Srishti Dasgupta"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - text: "Spatial Analysis Projects"
+        menu:
+          - href: coolnet.qmd
+            text: "CoolNet Framework"
+          - href: stockholm-transit.qmd
+            text: "Stockholm Transit Accessibility"
+          - href: sodertalje-parking.qmd
+            text: "Surface Parking Optimization"
+      - href: "Academic work.qmd"
+        text: "Academic Works"
