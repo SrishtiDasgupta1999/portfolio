@@ -18,7 +18,7 @@ Rather than treating all parking lots uniformly, a logical, step-by-step filteri
 
 1.  **Land Use & Ownership Categorization:** Parking lots were first categorized based on land ownership and operator type (such as municipal land, industrial operations, and commercial holdings) to identify management structures.
 
-![Parking Operator and Ownership](docs/parking.jpeg)
+![Parking Operator and Ownership](docs/assets/parking.jpeg)
 
 2.  **Multi-Criteria Evaluation:** Multiple distinct factors were evaluated simultaneously for every parcel by combining land ownership, spatial area thresholds ($\ge 1,000\text{ m}^2$ or $\ge 800\text{ m}^2$), and edge-to-node walking distances to public transport stops.
 3.  **Feasibility & Intervention Tiers:** By integrating these criteria together, lots were classified into actionable intervention tiers. This allows planners to evaluate which sites are most feasible for surface reduction, public land release, industrial pooling, or ecological depaving.
