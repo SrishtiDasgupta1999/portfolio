@@ -1,0 +1,8 @@
+[1,"==> quarto preview stockholm-transit.qmd --to html --no-watch-inputs --no-browse\n\n"]
+[1,"pandoc \n  to: html\n  output-file: stockholm-transit.html\n  standalone: true\n  title-prefix: Srishti Dasgupta\n  section-divs: true\n  html-math-method: mathjax\n  wrap: none\n  default-image-extension: png\n  \nmetadata\n  document-css: false\n  link-citations: true\n  date-format: long\n  lang: en\n  title: Public Transport For All?\n  subtitle: Spatial Analysis of Transit Accessibility in Stockholm\n  resources:\n    - docs/assets/AURA - Public Transport for All.pdf\n    - docs/assets/Report.pdf\n  \n"]
+[1,"Output created: docs\\stockholm-transit.html\n\n"]
+[1,"Preparing to preview\n"]
+[1,"\n"]
+[1,"Watching files for changes\nBrowse at http://localhost:7365/stockholm-transit.html\n"]
+[1,"Listening on http://127.0.0.1:7365/\n"]
+[1,"GET: /stockholm-transit.html\n"]
